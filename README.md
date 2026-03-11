@@ -299,6 +299,6 @@ MIT License - Silakan gunakan dan modifikasi sesuai kebutuhan Anda.
 
 ---
 
-**Built with ❤️ by Manus Agent**
+**BLJ Team**
 
 Platform ini dibangun dengan teknologi terkini untuk memberikan pengalaman marketplace yang seamless dan modern.
